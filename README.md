@@ -25,12 +25,12 @@ Brasil, 🇧🇷
 
 ## 🧠 O que eu faço
 
--   🏗️ Monitoramento e manutenção de redes
--   ⚡ Configuração em bash e shell script
--   🧩 Simulação em redes LAN
--   🔐 Implementação de políticas da LGPD e boas práticas
--   💳 Manutenção em ambiente virtualizado, Linux e Windows Server
--   🤖 Automações em API
+* 📡 Monitoramento e manutenção de redes
+* ⚡ Automação com Bash e Shell Script
+* 🧩 Simulação e testes de redes LAN (VLANs, DNS, DHCP e segurança)
+* 🔒 Boas práticas de segurança da informação e privacidade (LGPD)
+* 🖥️ Administração e manutenção em ambientes virtualizados e Linux
+* 🤖 Scripts de automação e integração via APIs
 
 ---
 
