@@ -10,14 +10,17 @@ Brasil, 🇧🇷
 ## 🌐 Onde me encontrar
 
 <p align="left">
+  <a href="https://www.linkedin.com/in/rafael-oliveira-bb4578318/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://wa.me/5522997059493?s=t">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
   <a href="https://github.com/27oliveirarafael">
-    <img src="https://img.shields.io/badge/GitHub-27oliveirarafael-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-27oliveirarafael-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
   <a href="https://instagram.com/vzzfael">
-    <img src="https://img.shields.io/badge/Instagram-@vzzfael-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.tiktok.com/@vzzfael">
-    <img src="https://img.shields.io/badge/TikTok-@vzzfael-000000?style=for-the-badge&logo=tiktok" />
+    <img src="https://img.shields.io/badge/Instagram-@vzzfael-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
