@@ -1,7 +1,7 @@
 ## Rafael Oliveira
 
-🚀 **Graduando em Redes de Computadores | Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro, IFRJ |** 
-Brasil - 🇧🇷
+🚀 **Graduando em Redes de Computadores | Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro - IFRJ |** 
+Brasil, 🇧🇷
 
 **Em busca da minha primeira oportunidade profissional em TI (Estágio, Suporte Técnico, Service Desk, Infraestrutura ou Analista de Redes), disponível para atuação na Região dos Lagos ou remota.**
 
@@ -82,4 +82,4 @@ Brasil - 🇧🇷
 ---
 
 ⭐ Se você gostou do meu trabalho, favorite o repositório!  
-🤝 Sempre aberto à colaborações, parcerias e boas ideias.
+🤝 Sempre aberto à colaborações, parcerias e novas ideias.
