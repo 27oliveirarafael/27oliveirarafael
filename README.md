@@ -13,7 +13,7 @@ Brasil - 🇧🇷
   <a href="https://github.com/27oliveirarafael">
     <img src="https://img.shields.io/badge/GitHub-27oliveirarafael-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://instagram.com/oreidosites">
+  <a href="https://instagram.com/vzzfael">
     <img src="https://img.shields.io/badge/Instagram-@vzzfael-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.tiktok.com/@vzzfael">
